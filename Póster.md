@@ -1,1 +1,1 @@
-![](https://github.com/PascualArroyo/Simulador_Contagio_COVID-19/blob/master/Póster_Simulador_COVID19.pdf)
+![](https://github.com/PascualArroyo/Simulador_Contagio_COVID-19/blob/master/SimulacionEscenario1_A.png)
