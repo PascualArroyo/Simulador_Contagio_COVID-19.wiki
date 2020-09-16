@@ -1,1 +1,0 @@
-/Users/pascual/Documents/Investigación/COVID-19/Simulador_Contagio_COVID-19/Coronavirus-1280x640.jpg
