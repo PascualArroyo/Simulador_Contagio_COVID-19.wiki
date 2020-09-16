@@ -1,0 +1,1 @@
+![](Póster_Simulador_COVID19.pdf)
