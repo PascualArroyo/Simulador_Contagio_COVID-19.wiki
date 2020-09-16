@@ -1,3 +1,5 @@
+# Simulación virtual de contagio adaptada al COVID-19
+
 Este estudio tiene la finalidad de presentar los resultados de una simulación virtual sobre un modelo de contagio adaptada al COVID-19. Se han simulado varios escenarios:
 
 - En el primero de ellos muestra una situación normal, sin medidas de prevención.
