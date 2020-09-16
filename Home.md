@@ -18,3 +18,7 @@ Descripción del **algoritmo** y parámetros utilizados:
 4. Se simulará día a día, en cada día los individuos contagiados podrán transferir el virus con una probabilidad del 10% a aquellos con los que se hayan relacionado. 
 5. Una vez contagiado un individuo entra en un periodo de incubación de dos días. Durante la incubación el individuo no podrá contagiar. A los 15 días de contagiarse cada individuo para curarse con un 90% de probabilidad o fallecer. Los individuos que superen la enfermedad no pueden volver a ser contagiados.
 6. El algoritmo detiene la simulación cuanto ningún miembro de la población está contagiado.
+
+
+
+![](https://github.com/PascualArroyo/Simulador_Contagio_COVID-19/blob/master/Coronavirus-1280x640.jpg)
