@@ -1,0 +1,1 @@
+![](https://github.com/PascualArroyo/Simulador_Contagio_COVID-19/blob/master/SimulacionEscenario3_A.png)
